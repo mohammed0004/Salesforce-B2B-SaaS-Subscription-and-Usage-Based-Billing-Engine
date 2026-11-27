@@ -1,1 +1,1 @@
-# B2B-SaaS-Subscription-and-Usage-Based-Billing-Engine
+https://docs.google.com/document/d/1GzGhLjbhZCXexyJRn3_KJIpwVMAny0sE-cREGFGpobc/edit?usp=sharing
